@@ -1,0 +1,9 @@
+
+body{margin:0;font-family:Segoe UI,sans-serif;background:#f5f7fa}
+nav{background:#1b5e20;color:#fff;padding:15px 30px}
+.hero{padding:80px 20px;text-align:center;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.4)),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef');background-size:cover;color:white}
+.cards{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;padding:30px}
+.card{background:white;padding:25px;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.1);width:250px;text-align:center}
+.card span{font-size:32px;font-weight:bold;color:#1b5e20}
+.chart-section,.flow{background:white;margin:20px;padding:30px;border-radius:15px}
+footer{text-align:center;background:#1b5e20;color:white;padding:20px}
